@@ -1,0 +1,9 @@
+# Release downloads are attached to GitHub releases, not committed
+*.unitypackage
+
+# OS / sync leftovers
+.DS_Store
+Thumbs.db
+desktop.ini
+.sync_*.db*
+*.sync-conflict-*
